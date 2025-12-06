@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "heroes_app",
+            "cwd": "heroes_app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "heroes_app (profile mode)",
+            "cwd": "heroes_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "heroes_app (release mode)",
+            "cwd": "heroes_app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
