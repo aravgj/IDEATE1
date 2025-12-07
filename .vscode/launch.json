@@ -6,20 +6,20 @@
     "configurations": [
         {
             "name": "heroes_app",
-            "cwd": "heroes_app",
+            "cwd": "APP\\heroes_app",
             "request": "launch",
             "type": "dart"
         },
         {
             "name": "heroes_app (profile mode)",
-            "cwd": "heroes_app",
+            "cwd": "APP\\heroes_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
             "name": "heroes_app (release mode)",
-            "cwd": "heroes_app",
+            "cwd": "APP\\heroes_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"
